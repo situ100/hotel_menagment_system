@@ -1,0 +1,1 @@
+public enum StatusRezerwacji { NOWA, ZAMELDOWANA, ZREALIZOWANA, ANULOWANA }

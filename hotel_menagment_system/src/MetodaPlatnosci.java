@@ -1,0 +1,1 @@
+public enum MetodaPlatnosci { GOTOWKA, KARTA, PRZELEW }

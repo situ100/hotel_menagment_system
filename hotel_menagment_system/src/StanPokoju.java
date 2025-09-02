@@ -1,0 +1,1 @@
+public enum StanPokoju { WOLNY, ZAREZERWOWANY, ZAJETY, DO_SPRZATANIA, AWARIA }
